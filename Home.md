@@ -29,12 +29,12 @@ A father wants to teach his son xylophone, the father wishes to go for an automa
 >               Table 2: Observation from a literature survey
 
 Sl.No | Observation from Surveys | Requirements
--- | -- |
-1. | Weight of Machine | It should be easy to carry and transportable
-2. | No of operations | The machine should work fine for at least 8 to 10 attempts
-3. | Cost | Machine should be built with minimum budget
-4. | No of tones played | The machine should play 2 tones per sec
-5. | Materials to be used | Materials used to build, must be non toxic and light weight
+-- | -- | -- |
+1 | Weight of Machine | It should be easy to carry and transportable
+2 | No of operations | The machine should work fine for at least 8 to 10 attempts
+3 | Cost | Machine should be built with minimum budget
+4 | No of tones played | The machine should play 2 tones per sec
+5 | Materials to be used | Materials used to build, must be non toxic and light weight
 
 # 1.3 Identifying Client's Objectives
 >             Table 3: Objectives identified
