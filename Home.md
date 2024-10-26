@@ -10,7 +10,7 @@ A father wants to teach his son xylophone, the father wishes to go for an automa
 > Table 1:Questions and answers
 
 | Sl. No. | Question | Answer | Objective/Function/Constraint |
-| --- | --- | --- |
+| --- | --- | --- | --- |
 | 1 | Bot should be automatic or manual? | The Bot should be semiautomatic | Objective |
 | 2 | Bot should be fixed or portable? | The Bot should be portable | Objective |
 | 3 | What should be the maximum weight of Bot? | Less than 1kg | Constraint |
